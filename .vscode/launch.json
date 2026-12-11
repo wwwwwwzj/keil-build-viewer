@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug keil-build-viewer",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\keil-build-viewer-debug.exe",
+      "args": [
+        "stm32g473_mc_bootloader_v4_1.uvprojx",
+        "-NOOBJ",
+        "-NOPATH"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "MIMode": "gdb",
+      "miDebuggerPath": "C:\\mingw64\\bin\\gdb.exe",
+      "preLaunchTask": "build keil-build-viewer"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build keil-build-viewer",
+      "type": "process",
+      "command": "gcc.exe",
+      "args": [
+        "-std=gnu11",
+        "-g",
+        "-O0",
+        "-Wall",
+        "-Wextra",
+        "keil-build-viewer.c",
+        "-o",
+        "keil-build-viewer-debug.exe"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": "$gcc",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
